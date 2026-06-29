@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3k0018/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 古今姓氏書辯證
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:30:00.246150'
+  source:
+    repository: kanripo
+    path: KR3k0018/KR3k0018_000.txt
+hash: sha256:3ab2a662c4f6a158f4ad7a581c3ff7ae0c5635c13259a586d1c7541609d0d421

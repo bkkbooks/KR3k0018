@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3k0018/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 古今姓氏書辯證
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:30:00.246150'
+  source:
+    repository: kanripo
+    path: KR3k0018/KR3k0018_000.txt
+hash: sha256:01c9330acf276406f2336764fc9333d4f53ee653d2c8a79c1c5355271bf009e5

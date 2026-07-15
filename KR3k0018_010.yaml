@@ -1,13 +1,13 @@
 canonical_identifier: bkk:krp/KR3k0018/krp/v1/juan/10
 seq: 10
 front:
-  text: 古今姓氏書辯證卷五考證第八頁前三行太子中允句原本作大理主簿按唐
-  hash: sha256:012fbc6f46057507b1a5c4dc4bac41946a6b311173f05d95131715fcc9d97ffe
+  text: 古今姓氏書辨證卷五考證第八頁前三行太子中允句原本作大理主簿按唐
+  hash: sha256:efd8c5789d2872e184f4d247511c9b7df54d0e4abf8e18d912eff7307cebe2e7
   markers:
   - {type: page-break, offset: 0, content: '', id: KR3k0018_WYG_010-1a, image: WYG0922/WYG0922-0075c.png}
 body:
-  text: 世系表佶為太子中允證為大理主簿今據改正第九頁前一行崔廓即四皓夏黄公句按新唐書宰相世系表載漢汶陽侯崔中牟生融融生石石生廓不言廓即夏黄公又考前漢書張良傳夏黄公在漢初年已八十餘此云仲牟曽孫時代不合恐誤第九頁前三行崔駰為長岑長句按長岑縣名崔駰為長岑長乃縣令之職原本作生長岑長三子盤瑗寔是以長岑為駰子名而盤瑗寔又為長之子其譌甚矣今據後漢書改正
-  hash: sha256:b69ed3997d9889198a0223755240e12bfa50ad3251ca524781f3955a33b92ef6
+  text: 世系表佶為太子中允證為大理主簿今據改正第九頁前一行崔廓即四皓夏黃公句按新唐書宰相世系表載漢汶陽侯崔中牟生融融生石石生廓不言廓即夏黃公又考前漢書張良傳夏黃公在漢初年已八十餘此云仲牟曽孫時代不合恐誤第九頁前三行崔駰為長岑長句按長岑縣名崔駰為長岑長乃縣令之職原本作生長岑長三子盤瑗實是以長岑為駰子名而盤瑗實又為長之子其訛甚矣今據後漢書改正
+  hash: sha256:419453a618d41869df31d9b076287b10f25b4f4819c65c98b0260a0b61950a62
 metadata:
   title: 古今姓氏書辯證
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR3k0018/KR3k0018_010.txt
-hash: sha256:5071ab69e0fbb83dfbfa85f7e704701c2b27b43cde4c769806cd951072855f62
+hash: sha256:b67b452fabfc15bee1d096db8ae57df253f7a67b365c137d6ce8317b2aca3e8f

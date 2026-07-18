@@ -302,6 +302,7 @@ markers:
   - {type: substitution, offset: 709, original: 虚, replacement: 虛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20813}}
   - {type: substitution, offset: 712, original: 㫖, replacement: 旨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0003}}
   - {type: punctuation, offset: 713, content: (, id: KR3k0018_krp_005-bkkpn1}
+  - {type: voice, offset: 713, length: 12, name: note, id: n1}
   - {type: punctuation, offset: 719, content: /, id: KR3k0018_krp_005-bkkpn2}
   - {type: substitution, offset: 720, original: 脱, replacement: 脫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19795}}
   - {type: substitution, offset: 722, original: 㫖, replacement: 旨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0003}}
@@ -436,6 +437,7 @@ markers:
   - {type: line-break, offset: 1080, content: '', id: KR3k0018_WYG_005-5b01}
   - {type: indent, offset: 1080, content: 　, id: KR3k0018_krp_005-bkkind63}
   - {type: punctuation, offset: 1083, content: (, id: KR3k0018_krp_005-bkkpn4}
+  - {type: voice, offset: 1083, length: 38, name: note, id: n2}
   - {type: punctuation, offset: 1100, content: /, id: KR3k0018_krp_005-bkkpn5}
   - {type: punctuation, offset: 1117, content: ), id: KR3k0018_krp_005-bkkpn6}
   - {type: 'kr:newline', offset: 1117, content: '
@@ -1016,4 +1018,4 @@ markers:
 
       ', id: KR3k0018_krp_005-bkkkrnewl196}
   back: []
-hash: sha256:18cc645d3148f330ac8969e878ef7f260e159d647865465bf5975cf1e7ab2017
+hash: sha256:116c29f042da4dff0d92333a45ed9638b2e0bff99ed395abd092347a7893d5df
